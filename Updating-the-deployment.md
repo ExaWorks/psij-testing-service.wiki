@@ -1,5 +1,5 @@
 These are the steps needed to deploy a new version of the service. The service currently runs on a GCE VM (testing.exaworks.org).
-* ssh yourusername@testing.exaworks.org
+The first steps you run on your local machine, until you get to the ssh step.
 
 * [OPTIONAL] If you do not have a clone of the repo, create one:
 
