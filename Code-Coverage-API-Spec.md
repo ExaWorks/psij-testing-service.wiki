@@ -1,0 +1,18 @@
+To retrieve files:
+1) Get Commit: from here:
+<img width="892" alt="Screen Shot 2023-03-17 at 11 17 50 AM" src="https://user-images.githubusercontent.com/59938691/225986491-6a25cd09-f229-4d89-af7b-ae703f208ff4.png">
+
+
+
+2) Then make requests like this:
+ https://raw.githubusercontent.com/ExaWorks/psij-python/d3363c04175bc1644db2ee48698e3597adc231d2/Makefile
+That will give you the file as it was at that commit
+
+
+***
+
+To get actual coverage info:
+git clone git@github.com:ExaWorks/psij-python.git
+ cd psij-python/
+ pip install -r requirements-tests.txt
+ make coverage-tests
