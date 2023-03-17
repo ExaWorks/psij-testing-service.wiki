@@ -13,6 +13,12 @@ That will give you the file as it was at that commit
 
 To get actual coverage info:
 git clone git@github.com:ExaWorks/psij-python.git
- cd psij-python/
- pip install -r requirements-tests.txt
- make coverage-tests
+
+* cd psij-python/
+* pip install -r requirements-tests.txt
+* make coverage-tests
+
+that makes coverage.xml
+
+
+
