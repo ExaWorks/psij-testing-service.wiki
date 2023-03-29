@@ -8,17 +8,9 @@
 1. Once you have the certs downloaded from digicert, you can copy them to the server.
 2. sudo vi /etc/nginx/conf.d/default.conf
 3. Add the following:
-`server {
-        listen          443 ssl http2;
-        server_name         testing-dev.psij.io psij.testing-dev.psij.io psij.io;
-        ssl_certificate     /home/ec2-user/certs2/star_psij_io.pem;
-        ssl_certificate_key /home/ec2-user/certs2/star_psij_io.key;
+<img width="925" alt="Screen Shot 2023-03-29 at 2 28 44 PM" src="https://user-images.githubusercontent.com/59938691/228671944-3c67b7ab-e934-41b4-97d4-d1e8f22fa235.png">
 
-        location / {
-                root    /usr/share/nginx/html/psi-j-testing-service/src/psij/web;
-                index   summary.html;
-        }
-}`
+
 4. The files listed above should be inside the cert.zip you got from digicert, except for the *.key file which you created in the CSR creation process.
 5. sudo systemctl restart nginx
 
