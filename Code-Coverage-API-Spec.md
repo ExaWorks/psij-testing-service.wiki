@@ -21,7 +21,7 @@ git clone git@github.com:ExaWorks/psij-python.git
 that makes coverage.xml
 
 
-`{
+{
 "tree": {
   open: true,
   contents: [
@@ -48,7 +48,7 @@ endif",
 },
 etc
 ]
-}`
+}
 
 
 
