@@ -1,7 +1,8 @@
 # Steps for getting a Cert
 1. Goto [servicenow.llnl.gov](https://servicenow.llnl.gov/) and submit a request for getting a SSL certificate
-2. This will start the process of getting you a digicert account
+2. This will start the process of getting you a digicert account.  They will then send you emails on what steps need to be completed for getting a cert for your domain.
 3. Do the CSR stuff for generating the server.key file.
+4. As one of their steps, they want you prove ownership of domain.  you do that with a TXT entry in your DNS.  you can do that here: https://domains.google.com/.
 
 
 # Installing the Certs on your Server
