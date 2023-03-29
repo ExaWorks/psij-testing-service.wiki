@@ -24,6 +24,9 @@ that makes coverage.xml
 
 # Sample API for FE to BE.
 
+<img width="516" alt="Screen Shot 2023-03-29 at 11 14 02 AM" src="https://user-images.githubusercontent.com/59938691/228631033-fef3b1d8-ab12-4ca4-ab35-6aba3dce8185.png">
+
+
 {
   "tree": {
     "open": true,
