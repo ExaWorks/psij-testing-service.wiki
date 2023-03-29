@@ -35,15 +35,11 @@ that makes coverage.xml
 }
 "rightSide": [
 {
-  code: "# This allows running things like "make tests -- -k local" to pass "-k local" as args to
-# pytest in the test target",
+  code: " This allows running things like "make tests -- -k local" to pass "-k local" as args to pytest in the test target",
   status: "white"
 },
 {
-  code: "ifeq (tests, $(firstword $(MAKECMDGOALS)))
-  TESTARGS := $(wordlist 2, $(words $(MAKECMDGOALS)), $(MAKECMDGOALS))
-  $(eval $(TESTARGS):;@true)
-endif",
+  code: "ifeq (tests, $(firstword $(MAKECMDGOALS)))  TESTARGS := $(wordlist 2, $(words $(MAKECMDGOALS)), $(MAKECMDGOALS)) $(eval $(TESTARGS):;@true) endif",
   status: "green"
 },
 etc
