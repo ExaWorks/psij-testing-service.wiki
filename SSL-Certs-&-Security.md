@@ -24,3 +24,8 @@ https://www.digicert.com/help/
 # How to Redirect to HTTPS
 
 If you are hosting the website within an EC2, you can utilize an application load balancer (ALB). You can find some documentation here: https://repost.aws/knowledge-center/elb-redirect-http-to-https-using-alb
+
+
+# Agent Installation
+LLNL security team would like us to install agents in order to monitor the server for security issues.  Installation of Nessus is detailed  here:
+https://myconfluence.llnl.gov/pages/viewpage.action?spaceKey=CSP&title=Linux+Nessus+Agent#LinuxNessusAgent-NessusAgentInstallation
