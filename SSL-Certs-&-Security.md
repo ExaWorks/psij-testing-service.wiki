@@ -31,4 +31,7 @@ If you are hosting the website within an EC2, you can utilize an application loa
 LLNL security team would like us to install agents in order to monitor the server for security issues.  Installation of Nessus is detailed  here:
 https://myconfluence.llnl.gov/pages/viewpage.action?spaceKey=CSP&title=Linux+Nessus+Agent#LinuxNessusAgent-NessusAgentInstallation
 
+## Crowdstrike
 Also, you will need to install crowdStrike.  You will need a crowdstrike token provided by Paul Ibarra.
+Here are the instructions for installing crowdstrike:
+https://www.crowdstrike.com/blog/tech-center/install-falcon-sensor-for-linux/
